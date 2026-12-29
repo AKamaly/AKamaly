@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 124" width="168" height="124" role="img" aria-label="LabFlow"><title>LabFlow</title><style>@keyframes in{from{opacity:0}to{opacity:1}}.in{animation:in .5s ease-out both}@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}.fl{animation:fl 4s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><path id="g600_76" d="M96 -710H206V-40L135 -101H544V0H96Z"/><path id="g600_97" d="M50 -138Q50 -203 91 -242Q132 -281 213 -297L383 -332Q383 -391 357 -419Q332 -448 281 -448Q234 -448 207 -428Q180 -407 170 -367L59 -374Q74 -453 133 -500Q191 -546 281 -546Q382 -546 436 -488Q490 -430 490 -326V-127Q490 -108 498 -100Q506 -92 524 -92H554V0Q535 4 507 4Q449 4 421 -26Q392 -55 390 -114H405Q397 -59 348 -24Q298 12 230 12Q181 12 140 -6Q98 -25 74 -59Q50 -94 50 -138ZM383 -208V-247L240 -218Q199 -210 180 -193Q162 -176 162 -146Q162 -115 183 -97Q205 -80 244 -80Q287 -80 319 -95Q350 -111 367 -140Q383 -168 383 -208Z"/><path id="g600_98" d="M175 -79 173 0H72V-710H179V-459Q201 -498 242 -522Q284 -546 335 -546Q400 -546 449 -512Q498 -478 525 -415Q551 -351 551 -267Q551 -183 525 -120Q498 -56 449 -22Q400 12 335 12Q281 12 239 -11Q198 -35 175 -79ZM438 -267Q438 -353 405 -400Q372 -448 314 -448Q272 -448 242 -426Q211 -405 195 -364Q179 -323 179 -267Q179 -211 195 -171Q211 -130 241 -108Q271 -86 312 -86Q371 -86 405 -134Q438 -182 438 -267Z"/><path id="g600_70" d="M96 -710H544V-609H144L206 -670V-344L144 -398H526V-297H144L206 -350V0H96Z"/><path id="g600_108" d="M215 -618H92V-710H221Q303 -710 345 -668Q386 -627 386 -545V0H279V-554Q279 -584 262 -601Q246 -618 215 -618ZM72 -92H568V0H72Z"/><path id="g600_111" d="M52 -267Q52 -351 83 -415Q114 -478 170 -512Q226 -546 300 -546Q373 -546 429 -512Q486 -478 517 -415Q548 -351 548 -267Q548 -183 517 -120Q486 -56 429 -22Q373 12 300 12Q226 12 170 -22Q114 -56 83 -120Q52 -183 52 -267ZM435 -267Q435 -351 399 -399Q364 -448 300 -448Q236 -448 201 -400Q165 -352 165 -267Q165 -182 201 -134Q236 -86 300 -86Q364 -86 399 -135Q435 -183 435 -267Z"/><path id="g600_119" d="M16 -534H130L188 -149L252 -458H348L412 -149L470 -534H584L480 0H364L300 -294L236 0H121Z"/></defs><g class="in" style="animation-delay:0.56s"><g class="fl" style="animation-delay:0.90s"><svg x="50" y="12" width="68" height="68" viewBox="0 0 1024 1024">
+  
+  <defs>
+    <linearGradient id="u53_tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD94A"/>
+      <stop offset="1" stop-color="#F5A800"/>
+    </linearGradient>
+    <linearGradient id="u53_gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="64" y="64" width="896" height="896" rx="208" fill="url(#u53_tile)"/>
+  <rect x="64" y="64" width="896" height="896" rx="208" fill="url(#u53_gloss)"/>
+  <g transform="translate(-26 0)">
+    <g fill="none" stroke="#1b1608" stroke-width="40" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M330 352 H420 V452 H520"/>
+      <path d="M330 672 H420 V572 H520"/>
+      <path d="M720 512 H800"/>
+    </g>
+    <g fill="#1b1608">
+      <rect x="204" y="292" width="126" height="120" rx="26"/>
+      <rect x="204" y="612" width="126" height="120" rx="26"/>
+      <rect x="520" y="392" width="200" height="240" rx="48"/>
+      <path d="M790 452 L870 512 L790 572 Z" stroke="#1b1608" stroke-width="16" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg></g></g><g class="in" style="animation-delay:0.76s"><g transform="translate(54.6 110) scale(0.01400)" fill="#f0f6fc"><use href="#g600_76" x="0"/><use href="#g600_97" x="600"/><use href="#g600_98" x="1200"/><use href="#g600_70" x="1800"/><use href="#g600_108" x="2400"/><use href="#g600_111" x="3000"/><use href="#g600_119" x="3600"/></g></g></svg>
