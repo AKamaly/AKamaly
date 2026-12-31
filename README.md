@@ -2,6 +2,10 @@
 
 <br>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tokens-dark.svg"><img src="assets/tokens-light.svg" width="100%" alt="1,196,004,592,000 tokens"></picture>
+
+<br>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Ali Kamaly, Founder and CEO of TestFlow. AI agents for electronics testing."></picture>
 
 <br>
