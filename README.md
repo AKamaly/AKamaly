@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="Daily activity, July to December 2026. 4,584 commits"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="Daily activity, July to December 2026. 13,420 actions"></picture>
 
 <br>
 
@@ -20,7 +20,7 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="2,306 commits since May 2026, 227 pull requests, 70 GitHub stars, 12 public repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="13,420 actions since July 2026, 227 pull requests, 70 GitHub stars, 12 public repos"></picture>
 
 <br>
 
